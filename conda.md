@@ -40,7 +40,7 @@ Imports:
     utils
 ```
 
-Same for the Python, package `pandas` requires `numpy`, `pytho-dateutil`, `matplotlib`, etc.
+Same for the Python, package `pandas` requires `numpy`, `python-dateutil`, `matplotlib`, etc.
 
 ## Enviroment
 
