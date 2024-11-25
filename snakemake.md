@@ -114,9 +114,23 @@ rule clean:
 
 ### List available rules
 
+```
+snakemake -l
+```
+
 ### Execute a rule
 
+```
+snakemake --cores 1 <RULE>
+# or
+snakemake -c 1 <RULE>
+```
+
 ### Force execute a rule
+
+```
+snakemake -c 1 -f <RULE>
+```
 
 ### Visualize a dag
 
