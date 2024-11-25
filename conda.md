@@ -149,6 +149,7 @@ When you create a Conda environment, it generates a structured directory contain
     Contains shared libraries and compiled binaries.
 
 - site-packages/:
+
     Location for packages installed via Conda or pip
 
 ## Lifecycle of a Conda Environment
