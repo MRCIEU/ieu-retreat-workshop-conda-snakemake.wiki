@@ -140,15 +140,15 @@ When you create a Conda environment, it generates a structured directory contain
 ```
 **Some important directories:**
 
-- bin/ (Linux/Mac) or Scripts/ (Windows):
+- `bin/` (Linux/Mac) or `Scripts/` (Windows):
 
     Contains executables like python and pip for the environment.
 
-- lib/:
+- `lib/`:
 
     Contains shared libraries and compiled binaries.
 
-- site-packages/:
+- `site-packages/`:
 
     Location for packages installed via Conda or pip
 
