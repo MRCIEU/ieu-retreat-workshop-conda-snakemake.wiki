@@ -233,6 +233,8 @@ conda env export > environment.yml
 
 [What is Anaconda?](https://freelearning.anaconda.cloud/get-started-with-anaconda)
 
+[Install Conda](https://docs.conda.io/projects/conda/en/latest/index.html)
+
 [Conda command cheatsheet](https://freelearning.anaconda.cloud/get-started-with-anaconda/18574) 
 
 
