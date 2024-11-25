@@ -10,11 +10,11 @@ A package is a collection of files and directories for a software product.
 
 - **Python:** Pandas, Matplotlib, Scikit-Learn
 
-A packcage repository is a collection of packages that are stored and organised in a centralised location, making it easier for user s to access, download, and install them.
+A packcage repository is a collection of packages that are stored and organised in a centralised location, making it easier for users to access, download, and install them.
 
-- **R:** CRAN
+- **R:** CRAN (The Comperhensive R Archieve Network)
 
-- **Python:** PyPI
+- **Python:** PyPI (Python Package Index)
 
 A package dependency is a relationship where one package requires other packages to function properly.
 
