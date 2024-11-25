@@ -6,15 +6,15 @@ Conda is an open-source tool for managing package repositories, package dependen
 
 A package is a collection of files and directories for a software product.
 
-**R:** ggplot2, MASS
+- **R:** ggplot2, MASS
 
-**Python:** Pandas, Matplotlib, Scikit-Learn
+- **Python:** Pandas, Matplotlib, Scikit-Learn
 
 A packcage repository is a collection of packages that are stored and organised in a centralised location, making it easier for user s to access, download, and install them.
 
-**R:** CRAN
+- **R:** CRAN
 
-**Python:** PyPI
+- **Python:** PyPI
 
 A package dependency is a relationship where one package requires other packages to function properly.
 
@@ -93,7 +93,7 @@ Conda channels are sources (repositories) where Conda retrieves packages. Channe
 
 The order of the channels is the order Conda will use to search for packages.
 
--` conda-forge`: A community-maintained repository with up-to-date and optimized packages.
+- `conda-forge`: A community-maintained repository with up-to-date and optimized packages.
 
 - `defaults`: The default Conda repository provided by Anaconda or Miniconda.
 
@@ -114,6 +114,42 @@ This section lists the software and libraries to be installed in the environment
 - Install `Graphviz` for visualisation
 
 ## Conda Environment Filetree Structure
+
+When you create a Conda environment, it generates a structured directory containing the environment's Python installation, packages, and metadata.
+
+```
+<conda_root>/envs/myenv/
+├── bin/                # Executables (e.g., python, pip, conda)
+│   ├── python          # Python executable
+│   ├── pip             # Pip executable
+│   └── conda           # Conda executable for this environment
+├── include/            # C header files for compiled extensions
+├── lib/                # Libraries (e.g., numpy, pandas)
+│   └── python3.9/      # Python version-specific libraries
+│       └── site-packages/
+│           ├── numpy/      # NumPy package
+│           ├── pandas/     # Pandas package
+│           ├── matplotlib/ # Matplotlib package
+│           └── pip/        # Pip metadata for pip-installed packages
+├── share/              # Shared data (e.g., documentation, configs)
+└── conda-meta/         # Metadata about installed packages
+    ├── numpy-1.21.2.json    # Metadata for numpy
+    ├── pandas-1.3.3.json    # Metadata for pandas
+    ├── python-3.9.json      # Metadata for Python
+    └── ...                  # Metadata for other dependencies
+```
+**Some important directories:**
+
+- bin/ (Linux/Mac) or Scripts/ (Windows):
+
+    Contains executables like python and pip for the environment.
+
+- lib/:
+
+    Contains shared libraries and compiled binaries.
+
+- site-packages/:
+    Location for packages installed via Conda or pip
 
 ## Lifecycle of a Conda Environment
 
@@ -195,6 +231,7 @@ conda env export > environment.yml
 # Reference
 
 [What is Anaconda?](https://freelearning.anaconda.cloud/get-started-with-anaconda)
+
 [Conda command cheatsheet](https://freelearning.anaconda.cloud/get-started-with-anaconda/18574) 
 
 
